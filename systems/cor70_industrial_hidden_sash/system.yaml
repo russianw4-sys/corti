@@ -1,0 +1,75 @@
+schemaVersion: 3
+id: "cor70_industrial_hidden_sash"
+name: "COR 70 Industrial — skryté křídlo"
+family: "window_turn_tilt"
+variant: "industrial_hidden_sash"
+version: "0.0.0-template"
+isFixture: false
+catalogStatus: "unverified_awaiting_catalog"
+purposeNote: "Samostatný datový balík systému COR 70 Industrial — skryté křídlo. Veškeré údaje doplnit ručně z oficiálního katalogu Cortizo — do té doby stav neověřeno."
+source:
+  document: null
+  pages: []
+  hash: null
+frameDepth_mm: null
+sashDepth_mm: null
+profileRoles:
+  frame:
+    - code: null
+      usage: "obvodový rám — kód doplnit z katalogu COR 70 Industrial — skryté křídlo"
+      side: "both"
+      cutOrientation: "outer_up"
+      requiredFaceRefs:
+        - "REF_MITER_OUTER"
+      note: "Hodnota chybí — čeká na oficiální katalog Cortizo."
+  glazing_bead:
+    - code: null
+      usage: "zasklívací lišta — kód doplnit z katalogu COR 70 Industrial — skryté křídlo"
+      side: "inner"
+      cutOrientation: "outer_up"
+      requiredFaceRefs:
+        - "REF_GLAZING_BASE"
+      note: "Hodnota chybí."
+  sash:
+    - code: null
+      usage: "křídlo — kód doplnit z katalogu COR 70 Industrial — skryté křídlo"
+      side: "both"
+      cutOrientation: "outer_up"
+      requiredFaceRefs:
+        - "REF_MITER_OUTER"
+      note: "Hodnota chybí."
+allowanceSetRef: "systems/cor70_industrial_hidden_sash/allowances.yaml"
+stockLength_mm:
+  value: null
+  source:
+    document: null
+    pages: []
+    hash: null
+  note: "Doplnit z katalogu."
+sawKerf_mm:
+  value: null
+  source:
+    document: null
+    pages: []
+    hash: null
+  note: "Doplnit dle pily."
+constraints:
+  minWidth_mm: null
+  maxWidth_mm: null
+  minHeight_mm: null
+  maxHeight_mm: null
+  minSashWidth_mm: null
+  maxSashWidth_mm: null
+  minSashHeight_mm: null
+  maxSashHeight_mm: null
+  maxSashWeight_kg: null
+  maxGlassArea_m2: null
+  maxGlassWidth_mm: null
+  maxGlassHeight_mm: null
+  minGlassThickness_mm: null
+  maxGlassThickness_mm: null
+expressions: {}
+joints: []
+meta:
+  migratedFrom: null
+  migratedAt: null

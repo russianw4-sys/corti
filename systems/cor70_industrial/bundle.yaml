@@ -1,0 +1,355 @@
+schemaVersion: 1
+id: "cor70_industrial"
+name: "COR 70 Industrial"
+category: "windows"
+variant: "industrial"
+familyId: "window_turn_tilt"
+verificationStatus: "neovereno"
+structuralAssessmentSupported: false
+allowanceSetRef: "systems/cor70_industrial/allowances.yaml"
+systemDefRef: "systems/cor70_industrial/system.yaml"
+catalog:
+  catalogName: null
+  catalogRevision: null
+  page: null
+  verifiedBy: null
+  verifiedAt: null
+  status: "missing"
+  note: "Čeká na vložení oficiálního katalogu Cortizo a ruční ověření."
+profiles:
+  - key: "frame"
+    labelCs: "Obvodový rám"
+    code: null
+    spec: null
+    unit: "mm"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+  - key: "sash"
+    labelCs: "Křídlo"
+    code: null
+    spec: null
+    unit: "mm"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+  - key: "glazing_bead"
+    labelCs: "Zasklívací lišta"
+    code: null
+    spec: null
+    unit: "mm"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+cutAnglesAndDeductions:
+  - jointKind: "frame_corner"
+    labelCs: "Roh rámu (úhel a řezný odpočet)"
+    angleStartDeg: null
+    angleEndDeg: null
+    deductionMm: null
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+  - jointKind: "sash_corner"
+    labelCs: "Roh křídla (úhel a řezný odpočet)"
+    angleStartDeg: null
+    angleEndDeg: null
+    deductionMm: null
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+  - jointKind: "glazing_bead_cut"
+    labelCs: "Zasklívací lišta (úhel a řezný odpočet)"
+    angleStartDeg: null
+    angleEndDeg: null
+    deductionMm: null
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+glazingTable:
+  - id: "default_unverified"
+    glassThicknessMinMm: null
+    glassThicknessMaxMm: null
+    glazingBeadCode: null
+    outerGasketCode: null
+    innerGasketCode: null
+    settingBlockCode: null
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Doplnit zasklívací tabulku z katalogu systému."
+gaskets:
+  - key: "outer_glazing_gasket"
+    labelCs: "Vnější zasklívací guma"
+    code: null
+    spec: null
+    unit: "m"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+  - key: "inner_glazing_gasket"
+    labelCs: "Vnitřní zasklívací guma"
+    code: null
+    spec: null
+    unit: "m"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+  - key: "stop_gasket"
+    labelCs: "Dorazové / středové těsnění"
+    code: null
+    spec: null
+    unit: "m"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+brushes:
+  - key: "brush_seal"
+    labelCs: "Těsnicí kartáček"
+    code: null
+    spec: null
+    unit: "m"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+hardware:
+  - key: "primary_hardware"
+    labelCs: "Hlavní kování / mechanismus"
+    code: null
+    spec: null
+    unit: "set"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+cornerCleatsAndConnectors:
+  - key: "frame_corner_cleat"
+    labelCs: "Rohovník rámu"
+    code: null
+    spec: null
+    unit: "pcs"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+  - key: "alignment_corner"
+    labelCs: "Vyrovnávací roh / spojka"
+    code: null
+    spec: null
+    unit: "pcs"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+fasteners:
+  - key: "assembly_screws"
+    labelCs: "Spojovací materiál (šrouby / nýty)"
+    code: null
+    spec: null
+    unit: "pcs"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+settingBlocks:
+  - key: "bearing_block"
+    labelCs: "Nosná podložka pod sklo"
+    code: null
+    spec: null
+    unit: "pcs"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+  - key: "distance_block"
+    labelCs: "Distanční podložka pod sklo"
+    code: null
+    spec: null
+    unit: "pcs"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+drainage:
+  - key: "drainage_cap"
+    labelCs: "Krytka odvodnění"
+    code: null
+    spec: null
+    unit: "pcs"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+  - key: "drainage_slot_spec"
+    labelCs: "Specifikace odvodňovacích drážek"
+    code: null
+    spec: null
+    unit: "mm"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+mullionsAndTransoms:
+  - key: "mullion"
+    labelCs: "Sloupek"
+    code: null
+    spec: null
+    unit: "mm"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+  - key: "transom"
+    labelCs: "Příčník"
+    code: null
+    spec: null
+    unit: "mm"
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+limits:
+  maxSashWidthMm:
+    value: null
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+  maxSashHeightMm:
+    value: null
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+  maxSashWeightKg:
+    value: null
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+  maxGlassAreaM2:
+    value: null
+    provenance:
+      catalogName: null
+      catalogRevision: null
+      page: null
+      verifiedBy: null
+      verifiedAt: null
+      status: "missing"
+      note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."
+barLengthsMm:
+  value: null
+  provenance:
+    catalogName: null
+    catalogRevision: null
+    page: null
+    verifiedBy: null
+    verifiedAt: null
+    status: "missing"
+    note: "Údaj chybí — čeká na ruční zadání z katalogu Cortizo."

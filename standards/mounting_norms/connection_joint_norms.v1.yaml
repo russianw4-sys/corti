@@ -1,0 +1,55 @@
+schemaVersion: 1
+packId: "connection_joint_and_dilation_norms"
+edition: "unverified-draft-v1"
+effectiveFrom: null
+presets:
+  - id: "csn_74_6077"
+    nameCs: "ČSN 74 6077 — Okna a vnější dveře (šablona)"
+    source: "ČSN 74 6077"
+    edition: null
+    effectiveFrom: null
+    verificationStatus: "unverified"
+    verifiedBy: null
+    verifiedAt: null
+    alphaPerK: null
+    tInstallC: null
+    tMinC: null
+    tMaxC: null
+    minJointWidthMm: null
+    maxJointWidthMm: null
+    maxSealantMovementPct: null
+    noteCs: "Hodnoty normy ČSN 74 6077 nejsou vyplněny ani ručně ověřeny — do doplnění vrací „nelze posoudit“."
+
+  - id: "din_18542_ift"
+    nameCs: "DIN 18542 / ift Rosenheim — Spárové pásky (šablona)"
+    source: "DIN 18542 / ift Rosenheim"
+    edition: null
+    effectiveFrom: null
+    verificationStatus: "unverified"
+    verifiedBy: null
+    verifiedAt: null
+    alphaPerK: null
+    tInstallC: null
+    tMinC: null
+    tMaxC: null
+    minJointWidthMm: null
+    maxJointWidthMm: null
+    maxSealantMovementPct: null
+    noteCs: "Hodnoty DIN 18542 nejsou vyplněny ani ručně ověřeny — do doplnění vrací „nelze posoudit“."
+
+  - id: "en_aw_6060_cortizo_ref"
+    nameCs: "Cortizo / EN AW-6060 T66 — Katalogové parametry (šablona)"
+    source: "Katalog Cortizo / EN AW-6060"
+    edition: null
+    effectiveFrom: null
+    verificationStatus: "unverified"
+    verifiedBy: null
+    verifiedAt: null
+    alphaPerK: null
+    tInstallC: null
+    tMinC: null
+    tMaxC: null
+    minJointWidthMm: null
+    maxJointWidthMm: null
+    maxSealantMovementPct: null
+    noteCs: "Součinitel teplotní roztažnosti a teplotní rozsah doplnit ručně z ověřeného podkladu."

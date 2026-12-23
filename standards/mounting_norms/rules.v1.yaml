@@ -1,0 +1,109 @@
+schemaVersion: 1
+packId: "cz_mounting_norms"
+edition: "unverified-draft-v1"
+effectiveFrom: null
+rules:
+  - id: "opening_survey.tolerance"
+    category: "opening_survey"
+    titleCs: "Zaměření otvoru — tolerance rozměrů a rovinnosti"
+    descriptionCs: "Maximální přípustné odchylky šířky, výšky, úhlopříček a rovinnosti ostění."
+    value: null
+    unit: "mm"
+    operator: "<="
+    source: null
+    edition: null
+    effectiveFrom: null
+    verificationStatus: "unverified"
+    verifiedBy: null
+    verifiedAt: null
+    noteCs: "Hodnotu normy je nutné ručně doplnit a ověřit."
+
+  - id: "window_position.isotherm_zone"
+    category: "window_position"
+    titleCs: "Poloha okna v ostění — tepelně-technická zóna"
+    descriptionCs: "Požadovaná poloha rámu vůči tepelné izolaci a průběhu izotermy."
+    value: null
+    unit: "mm"
+    operator: "required"
+    source: null
+    edition: null
+    effectiveFrom: null
+    verificationStatus: "unverified"
+    verifiedBy: null
+    verifiedAt: null
+    noteCs: "Hodnotu normy je nutné ručně doplnit a ověřit."
+
+  - id: "anchoring.max_spacing"
+    category: "anchoring"
+    titleCs: "Kotvení — maximální rozteč kotev a vzdálenost od rohu"
+    descriptionCs: "Rozteč kotevních bodů, typ kotvení do podkladu a přenos svislého i vodorovného zatížení."
+    value: null
+    unit: "mm"
+    operator: "<="
+    source: null
+    edition: null
+    effectiveFrom: null
+    verificationStatus: "unverified"
+    verifiedBy: null
+    verifiedAt: null
+    noteCs: "Hodnotu normy je nutné ručně doplnit a ověřit."
+
+  - id: "connection_joint.three_levels"
+    category: "connection_joint"
+    titleCs: "Připojovací spára — tři funkční roviny (parotěsnost, izolace, odolnost dešti)"
+    descriptionCs: "Požadavky na interiérovou parotěsnou rovinu, tepelnou/akustickou izolaci a exteriérovou ochranu proti hnanému dešti."
+    value: null
+    unit: null
+    operator: "required"
+    source: null
+    edition: null
+    effectiveFrom: null
+    verificationStatus: "unverified"
+    verifiedBy: null
+    verifiedAt: null
+    noteCs: "Hodnotu normy (vč. hodnot Sd a tlaku) je nutné ručně doplnit a ověřit."
+
+  - id: "expansion_joint.thermal_movement"
+    category: "expansion_joint"
+    titleCs: "Dilatace — tepelná roztažnost a šířka spáry"
+    descriptionCs: "Přípustná šířka připojovací/dilatační spáry s ohledem na barvu profilu a délku prvku."
+    value: null
+    unit: "mm"
+    operator: ">="
+    source: null
+    edition: null
+    effectiveFrom: null
+    verificationStatus: "unverified"
+    verifiedBy: null
+    verifiedAt: null
+    noteCs: "Hodnotu normy je nutné ručně doplnit a ověřit."
+
+  - id: "sill.slope_and_overhang"
+    category: "sill"
+    titleCs: "Parapet — spád, přesah, vodotěsnost a napojení na rám"
+    descriptionCs: "Požadavky na sklon vnějšího parapetu, přesah přes líc fasády a koncovky."
+    value: null
+    unit: "deg"
+    operator: ">="
+    source: null
+    edition: null
+    effectiveFrom: null
+    verificationStatus: "unverified"
+    verifiedBy: null
+    verifiedAt: null
+    noteCs: "Hodnotu normy je nutné ručně doplnit a ověřit."
+
+  - id: "safety_glazing.protection"
+    category: "safety_glazing"
+    titleCs: "Bezpečnostní sklo — ochrana proti propadnutí a poranění"
+    descriptionCs: "Požadavky na třídu a skladbu bezpečnostního zasklení podle výšky parapetu a způsobu užívání."
+    value: null
+    unit: null
+    operator: "required"
+    source: null
+    edition: null
+    effectiveFrom: null
+    verificationStatus: "unverified"
+    verifiedBy: null
+    verifiedAt: null
+    noteCs: "Hodnotu normy je nutné ručně doplnit a ověřit. Statiku střešních prvků aplikace neposuzuje ani neschvaluje."
