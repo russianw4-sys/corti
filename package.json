@@ -22,7 +22,8 @@
     "allowances:template": "tsx scripts/allowancesTemplate.ts",
     "allowances:import": "tsx scripts/allowancesImport.ts",
     "allowances:report": "tsx scripts/allowanceCompletenessReport.ts",
-    "intake": "tsx scripts/intake.ts"
+    "intake": "tsx scripts/intake.ts",
+    "pack:zip": "python3 scripts/packProjectZip.py"
   },
   "dependencies": {
     "@firebase/eslint-plugin-security-rules": "^0.0.2",

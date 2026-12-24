@@ -1890,6 +1890,16 @@ async function startServer(): Promise<void> {
     }
   });
 
+  // 12. Endpoint pro stažení celého projektu v ZIP archivu
+  app.get('/api/download-project-zip', (_req: Request, res: Response) => {
+    const zipPath = path.resolve(__dirname, 'cortizo_project_archive.zip');
+    if (fs.existsSync(zipPath)) {
+      res.download(zipPath, 'cortizo_project_archive.zip');
+    } else {
+      res.status(404).json({ error: 'ZIP archiv nebyl nalezen.' });
+    }
+  });
+
   if (!IS_PROD) {
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({

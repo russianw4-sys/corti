@@ -1682,6 +1682,15 @@ export function RibbonBar(props: RibbonBarProps) {
                       <span>Online spolupráce &amp; 3D chat</span>
                     </button>
                   )}
+                  <a
+                    href="/cortizo_project_archive.zip"
+                    download="cortizo_project_archive.zip"
+                    onClick={() => setMoreMenuOpen(false)}
+                    className="flex w-full cursor-pointer items-center gap-2 px-3 py-1.5 text-left text-[#f59e0b] hover:bg-[#1c2536] hover:text-[#fbbf24]"
+                  >
+                    <FolderArchive className="h-3.5 w-3.5 text-[#f59e0b]" />
+                    <span>Stáhnout celý projekt (.ZIP)</span>
+                  </a>
                 </div>
               )}
             </div>
